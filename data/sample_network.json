@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "locations": [
+    {
+      "id": "A",
+      "name": "Colombo Warehouse",
+      "latitude": 6.9271,
+      "longitude": 79.8612,
+      "location_type": "Warehouse"
+    },
+    {
+      "id": "B",
+      "name": "Peliyagoda",
+      "latitude": 6.96,
+      "longitude": 79.89,
+      "location_type": "Junction"
+    },
+    {
+      "id": "C",
+      "name": "Kelaniya",
+      "latitude": 6.9553,
+      "longitude": 79.921,
+      "location_type": "Customer"
+    },
+    {
+      "id": "D",
+      "name": "Kiribathgoda",
+      "latitude": 6.978,
+      "longitude": 79.929,
+      "location_type": "Customer"
+    },
+    {
+      "id": "E",
+      "name": "Wattala",
+      "latitude": 6.989,
+      "longitude": 79.891,
+      "location_type": "Customer"
+    },
+    {
+      "id": "F",
+      "name": "Kadawatha",
+      "latitude": 7.001,
+      "longitude": 79.951,
+      "location_type": "Customer"
+    }
+  ],
+  "roads": [
+    {
+      "id": "R1",
+      "source_id": "A",
+      "destination_id": "B",
+      "distance_km": 4,
+      "is_closed": false
+    },
+    {
+      "id": "R2",
+      "source_id": "A",
+      "destination_id": "C",
+      "distance_km": 8,
+      "is_closed": false
+    },
+    {
+      "id": "R3",
+      "source_id": "B",
+      "destination_id": "C",
+      "distance_km": 3,
+      "is_closed": false
+    },
+    {
+      "id": "R4",
+      "source_id": "B",
+      "destination_id": "E",
+      "distance_km": 5,
+      "is_closed": false
+    },
+    {
+      "id": "R5",
+      "source_id": "C",
+      "destination_id": "D",
+      "distance_km": 4,
+      "is_closed": false
+    },
+    {
+      "id": "R6",
+      "source_id": "E",
+      "destination_id": "D",
+      "distance_km": 6,
+      "is_closed": false
+    },
+    {
+      "id": "R7",
+      "source_id": "D",
+      "destination_id": "F",
+      "distance_km": 5,
+      "is_closed": false
+    },
+    {
+      "id": "R8",
+      "source_id": "E",
+      "destination_id": "F",
+      "distance_km": 10,
+      "is_closed": false
+    }
+  ]
+}
